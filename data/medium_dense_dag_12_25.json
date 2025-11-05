@@ -1,0 +1,179 @@
+{
+  "vertices": [
+    {
+      "id": "T0",
+      "duration": 2
+    },
+    {
+      "id": "T1",
+      "duration": 4
+    },
+    {
+      "id": "T2",
+      "duration": 5
+    },
+    {
+      "id": "T3",
+      "duration": 1
+    },
+    {
+      "id": "T4",
+      "duration": 5
+    },
+    {
+      "id": "T5",
+      "duration": 3
+    },
+    {
+      "id": "T6",
+      "duration": 4
+    },
+    {
+      "id": "T7",
+      "duration": 5
+    },
+    {
+      "id": "T8",
+      "duration": 3
+    },
+    {
+      "id": "T9",
+      "duration": 3
+    },
+    {
+      "id": "T10",
+      "duration": 4
+    },
+    {
+      "id": "T11",
+      "duration": 5
+    }
+  ],
+  "edges": [
+    {
+      "from": "T0",
+      "to": "T1",
+      "weight": 4
+    },
+    {
+      "from": "T0",
+      "to": "T2",
+      "weight": 4
+    },
+    {
+      "from": "T0",
+      "to": "T3",
+      "weight": 1
+    },
+    {
+      "from": "T1",
+      "to": "T4",
+      "weight": 4
+    },
+    {
+      "from": "T1",
+      "to": "T5",
+      "weight": 2
+    },
+    {
+      "from": "T2",
+      "to": "T4",
+      "weight": 4
+    },
+    {
+      "from": "T2",
+      "to": "T6",
+      "weight": 3
+    },
+    {
+      "from": "T3",
+      "to": "T5",
+      "weight": 4
+    },
+    {
+      "from": "T3",
+      "to": "T6",
+      "weight": 1
+    },
+    {
+      "from": "T4",
+      "to": "T7",
+      "weight": 1
+    },
+    {
+      "from": "T4",
+      "to": "T8",
+      "weight": 4
+    },
+    {
+      "from": "T5",
+      "to": "T7",
+      "weight": 2
+    },
+    {
+      "from": "T5",
+      "to": "T9",
+      "weight": 2
+    },
+    {
+      "from": "T6",
+      "to": "T8",
+      "weight": 2
+    },
+    {
+      "from": "T6",
+      "to": "T9",
+      "weight": 2
+    },
+    {
+      "from": "T7",
+      "to": "T10",
+      "weight": 2
+    },
+    {
+      "from": "T7",
+      "to": "T11",
+      "weight": 4
+    },
+    {
+      "from": "T8",
+      "to": "T10",
+      "weight": 2
+    },
+    {
+      "from": "T8",
+      "to": "T11",
+      "weight": 2
+    },
+    {
+      "from": "T9",
+      "to": "T10",
+      "weight": 2
+    },
+    {
+      "from": "T9",
+      "to": "T11",
+      "weight": 2
+    },
+    {
+      "from": "T1",
+      "to": "T7",
+      "weight": 4
+    },
+    {
+      "from": "T2",
+      "to": "T9",
+      "weight": 4
+    },
+    {
+      "from": "T3",
+      "to": "T8",
+      "weight": 1
+    },
+    {
+      "from": "T4",
+      "to": "T10",
+      "weight": 2
+    }
+  ]
+}

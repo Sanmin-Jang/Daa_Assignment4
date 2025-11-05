@@ -1,0 +1,343 @@
+{
+  "vertices": [
+    {
+      "id": "T0",
+      "duration": 3
+    },
+    {
+      "id": "T1",
+      "duration": 3
+    },
+    {
+      "id": "T2",
+      "duration": 2
+    },
+    {
+      "id": "T3",
+      "duration": 1
+    },
+    {
+      "id": "T4",
+      "duration": 3
+    },
+    {
+      "id": "T5",
+      "duration": 4
+    },
+    {
+      "id": "T6",
+      "duration": 2
+    },
+    {
+      "id": "T7",
+      "duration": 2
+    },
+    {
+      "id": "T8",
+      "duration": 5
+    },
+    {
+      "id": "T9",
+      "duration": 3
+    },
+    {
+      "id": "T10",
+      "duration": 5
+    },
+    {
+      "id": "T11",
+      "duration": 5
+    },
+    {
+      "id": "T12",
+      "duration": 1
+    },
+    {
+      "id": "T13",
+      "duration": 5
+    },
+    {
+      "id": "T14",
+      "duration": 4
+    },
+    {
+      "id": "T15",
+      "duration": 3
+    },
+    {
+      "id": "T16",
+      "duration": 2
+    },
+    {
+      "id": "T17",
+      "duration": 2
+    },
+    {
+      "id": "T18",
+      "duration": 2
+    },
+    {
+      "id": "T19",
+      "duration": 5
+    },
+    {
+      "id": "T20",
+      "duration": 5
+    },
+    {
+      "id": "T21",
+      "duration": 4
+    },
+    {
+      "id": "T22",
+      "duration": 3
+    },
+    {
+      "id": "T23",
+      "duration": 3
+    },
+    {
+      "id": "T24",
+      "duration": 5
+    },
+    {
+      "id": "T25",
+      "duration": 5
+    },
+    {
+      "id": "T26",
+      "duration": 4
+    },
+    {
+      "id": "T27",
+      "duration": 4
+    }
+  ],
+  "edges": [
+    {
+      "from": "T0",
+      "to": "T2",
+      "weight": 2
+    },
+    {
+      "from": "T0",
+      "to": "T2",
+      "weight": 1
+    },
+    {
+      "from": "T1",
+      "to": "T6",
+      "weight": 3
+    },
+    {
+      "from": "T1",
+      "to": "T6",
+      "weight": 3
+    },
+    {
+      "from": "T2",
+      "to": "T5",
+      "weight": 1
+    },
+    {
+      "from": "T2",
+      "to": "T5",
+      "weight": 3
+    },
+    {
+      "from": "T3",
+      "to": "T8",
+      "weight": 1
+    },
+    {
+      "from": "T3",
+      "to": "T7",
+      "weight": 2
+    },
+    {
+      "from": "T4",
+      "to": "T6",
+      "weight": 3
+    },
+    {
+      "from": "T4",
+      "to": "T7",
+      "weight": 1
+    },
+    {
+      "from": "T5",
+      "to": "T7",
+      "weight": 1
+    },
+    {
+      "from": "T5",
+      "to": "T7",
+      "weight": 2
+    },
+    {
+      "from": "T6",
+      "to": "T9",
+      "weight": 2
+    },
+    {
+      "from": "T6",
+      "to": "T11",
+      "weight": 1
+    },
+    {
+      "from": "T7",
+      "to": "T11",
+      "weight": 2
+    },
+    {
+      "from": "T7",
+      "to": "T10",
+      "weight": 3
+    },
+    {
+      "from": "T8",
+      "to": "T12",
+      "weight": 2
+    },
+    {
+      "from": "T8",
+      "to": "T11",
+      "weight": 1
+    },
+    {
+      "from": "T9",
+      "to": "T14",
+      "weight": 1
+    },
+    {
+      "from": "T9",
+      "to": "T12",
+      "weight": 2
+    },
+    {
+      "from": "T10",
+      "to": "T14",
+      "weight": 2
+    },
+    {
+      "from": "T10",
+      "to": "T11",
+      "weight": 2
+    },
+    {
+      "from": "T11",
+      "to": "T12",
+      "weight": 3
+    },
+    {
+      "from": "T11",
+      "to": "T16",
+      "weight": 3
+    },
+    {
+      "from": "T12",
+      "to": "T15",
+      "weight": 2
+    },
+    {
+      "from": "T12",
+      "to": "T14",
+      "weight": 2
+    },
+    {
+      "from": "T13",
+      "to": "T18",
+      "weight": 1
+    },
+    {
+      "from": "T13",
+      "to": "T17",
+      "weight": 2
+    },
+    {
+      "from": "T14",
+      "to": "T18",
+      "weight": 1
+    },
+    {
+      "from": "T14",
+      "to": "T15",
+      "weight": 2
+    },
+    {
+      "from": "T15",
+      "to": "T16",
+      "weight": 2
+    },
+    {
+      "from": "T15",
+      "to": "T18",
+      "weight": 3
+    },
+    {
+      "from": "T16",
+      "to": "T19",
+      "weight": 2
+    },
+    {
+      "from": "T16",
+      "to": "T21",
+      "weight": 1
+    },
+    {
+      "from": "T17",
+      "to": "T19",
+      "weight": 1
+    },
+    {
+      "from": "T17",
+      "to": "T20",
+      "weight": 2
+    },
+    {
+      "from": "T18",
+      "to": "T22",
+      "weight": 1
+    },
+    {
+      "from": "T18",
+      "to": "T22",
+      "weight": 3
+    },
+    {
+      "from": "T19",
+      "to": "T23",
+      "weight": 2
+    },
+    {
+      "from": "T19",
+      "to": "T24",
+      "weight": 2
+    },
+    {
+      "from": "T5",
+      "to": "T8",
+      "weight": 2
+    },
+    {
+      "from": "T8",
+      "to": "T11",
+      "weight": 1
+    },
+    {
+      "from": "T11",
+      "to": "T5",
+      "weight": 1
+    },
+    {
+      "from": "T15",
+      "to": "T18",
+      "weight": 3
+    },
+    {
+      "from": "T18",
+      "to": "T15",
+      "weight": 2
+    }
+  ]
+}
