@@ -22,6 +22,7 @@ public class Main {
         testWithDataset("large_complex_35_45.json");
         testWithDataset("large_almost_dag_28_35.json");
         testWithDataset("large_multiple_scc_45_60.json");
+        testWithDataset("task_converted.json");
     }
 
     private static void testWithDataset(String filename) {
